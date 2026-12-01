@@ -11,7 +11,7 @@
   "facebookAppState": "JSON.parse(process.env.APPSTATE)",
   "antiInbox": false,
   "language": "fr",
-  "nickNameBot": "ᏒᎬᎩᎬᏕ ᏦᎥᏁᎶᎠᎾᎷ",
+  "nickNameBot": "ᏝᎧᏒᎴ ᏦᎥᏁᎶᎠᎾᎷ",
   "prefix": "!",
   "noPrefix": false,
   "adminOnly": {
@@ -22,10 +22,10 @@
     "61591127625090"
   ],
   "premiumUsers": [
-    "61591127625090"
+    61596015203448"
   ],
   "devUsers": [
-    "61591127625090"
+    "61596015203448"
   ],
   "whiteListMode": {
     "enable": false,
